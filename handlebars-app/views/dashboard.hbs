@@ -1,0 +1,17 @@
+<h2>Your Tasks</h2>
+
+<form method="POST" action="/tasks">
+  <input name="title" placeholder="New Task" required />
+  <button type="submit">Add Task</button>
+</form>
+
+<ul>
+  {{#each tasks}}
+    <li>
+      {{this.title}}
+      <form method="POST" action="/tasks/{{this._id}}/delete" style="display:inline;">
+        <button type="submit">Delete</button>
+      </form>
+    </li>
+  {{/each}}
+</ul>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+</head>
+<body>
+  <%- include('../partials/header') %>
+  <%- include('../partials/nav') %>
+
+  <h2>Your Tasks</h2>
+
+  <form method="POST" action="/tasks">
+    <input name="title" placeholder="New Task" required />
+    <button type="submit">Add Task</button>
+  </form>
+
+  <ul>
+    <% tasks.forEach(task => { %>
+      <li>
+        <%= task.title %>
+        <form method="POST" action="/tasks/<%= task._id %>/delete" style="display:inline;">
+          <button type="submit">Delete</button>
+        </form>
+      </li>
+    <% }) %>
+  </ul>
+
+  <%- include('../partials/footer') %>
+</body>
+</html>
