@@ -11,7 +11,7 @@ Node.js, Express, MongoDB, Handlebars, and EJS.
 - user registration
 - user login
 - protected dashboard
-- add task
+- create task
 - delete task
 - about page
 - contact page
@@ -25,5 +25,22 @@ Node.js, Express, MongoDB, Handlebars, and EJS.
 - bcryptjs
 - cookie-parser
 - dotenv
+
+## Project Structure
+- handlebars-app
+- ejs-app  
+
+## How to Used
+- open the browser:
+http://localhost:3000
+
+- register a new user
+- login
+- add and delete task
+- view about and contact pages
+
+## Conclusion
+This lab show building a full-stack application with
+authentication, database integration.
 
 
